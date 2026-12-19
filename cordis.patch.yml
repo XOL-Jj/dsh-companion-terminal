@@ -1,0 +1,11 @@
+# dsh-companion-terminal · 宿主补丁
+# 没有 inject 时 ctx.get('tools') 等会是 undefined，注册会静默失败。
+- insert:
+    - id: companion-terminal
+      name: dsh-companion-terminal
+      inject:
+        - tools
+        - agents
+        - webServer
+        - sessions
+      config: {}

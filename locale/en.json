@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Companion terminal",
+    "description": "Connect an ESP32 companion to DSH: device connection settings, voice wake-up for a chosen session, session-facing speech tools, and a Companion terminal sidebar panel after Scheduled tasks.",
+    "detail": "docs/DETAIL.md"
+  }
+}

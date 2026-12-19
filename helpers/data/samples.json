@@ -1,0 +1,14 @@
+[
+ {
+  "id": "b:default",
+  "name": "内置表情",
+  "url": null,
+  "mode": "builtin"
+ },
+ {
+  "id": "b:whale",
+  "name": "鲸鱼（自绘）",
+  "url": "samples/whale.svg",
+  "mode": "raw"
+ }
+]

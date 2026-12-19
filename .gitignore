@@ -1,0 +1,19 @@
+# dependencies
+node_modules/
+
+# python
+__pycache__/
+*.pyc
+
+# local state / secrets
+.env
+.env.*
+!.env.example
+state.json
+*.log
+*.wav
+*.mp3
+
+# local voice/model downloads
+voices/
+models/
